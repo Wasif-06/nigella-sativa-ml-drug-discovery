@@ -1,0 +1,42 @@
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK       I    between atoms: N1_4  and  C5_6 
+REMARK    1  A    between atoms: C5_6  and  C6_8 
+REMARK    2  A    between atoms: C6_8  and  N2_9 
+REMARK    3  A    between atoms: N2_9  and  C7_10 
+REMARK    4  A    between atoms: C14_17  and  O2_20 
+ROOT
+HETATM    1  C1  UNL     1       4.869  -1.823   0.127  1.00  0.00     0.023 C 
+HETATM    2  C2  UNL     1       5.173  -0.342  -0.084  1.00  0.00     0.042 C 
+HETATM    3  C3  UNL     1       3.781   0.300  -0.138  1.00  0.00     0.194 C 
+HETATM    4  N1  UNL     1       2.979  -0.555   0.744  1.00  0.00    -0.333 N 
+HETATM    5  C4  UNL     1       3.673  -1.791   1.066  1.00  0.00     0.127 C 
+HETATM    6  C5  UNL     1       1.790  -0.237   1.363  1.00  0.00     0.249 C 
+HETATM    7  O1  UNL     1       1.270  -1.000   2.183  1.00  0.00    -0.271 OA
+HETATM    8  C17 UNL     1       3.264   0.322  -1.523  1.00  0.00     0.084 C 
+HETATM    9  N3  UNL     1       2.856   0.357  -2.609  1.00  0.00    -0.195 NA
+ENDROOT
+BRANCH   6  10
+HETATM   10  C6  UNL     1       1.149   1.121   1.021  1.00  0.00     0.372 C 
+BRANCH  10  11
+HETATM   11  N2  UNL     1      -0.247   1.181   1.487  1.00  0.00     0.102 N 
+HETATM   12  H10 UNL     1      -0.308   0.562   2.305  1.00  0.00     0.317 HD
+BRANCH  11  13
+HETATM   13  C7  UNL     1      -1.281   0.784   0.514  1.00  0.00     0.161 C 
+HETATM   14  C8  UNL     1      -1.414   1.832  -0.623  1.00  0.00     0.046 C 
+HETATM   15  C9  UNL     1      -2.575   1.466  -1.567  1.00  0.00    -0.009 C 
+HETATM   16  C10 UNL     1      -3.888   1.438  -0.770  1.00  0.00     0.009 C 
+HETATM   17  C15 UNL     1      -2.318   0.076  -2.169  1.00  0.00     0.042 C 
+HETATM   18  C11 UNL     1      -3.798   0.394   0.354  1.00  0.00    -0.009 C 
+HETATM   19  C12 UNL     1      -2.631   0.757   1.289  1.00  0.00     0.046 C 
+HETATM   20  C13 UNL     1      -3.542  -0.990  -0.257  1.00  0.00     0.042 C 
+HETATM   21  C14 UNL     1      -2.226  -0.974  -1.050  1.00  0.00     0.061 C 
+HETATM   22  C16 UNL     1      -1.061  -0.615  -0.110  1.00  0.00     0.079 C 
+BRANCH  21  23
+HETATM   23  O2  UNL     1      -2.004  -2.252  -1.633  1.00  0.00    -0.390 OA
+HETATM   24  H25 UNL     1      -1.907  -2.897  -0.912  1.00  0.00     0.210 HD
+ENDBRANCH  21  23
+ENDBRANCH  11  13
+ENDBRANCH  10  11
+ENDBRANCH   6  10
+TORSDOF 4

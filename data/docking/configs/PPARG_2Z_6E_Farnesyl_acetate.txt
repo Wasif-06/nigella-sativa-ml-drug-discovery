@@ -1,0 +1,12 @@
+receptor = receptors\6MS7_receptor.pdbqt
+ligand = ligands_pdbqt\2Z_6E_Farnesyl_acetate.pdbqt
+center_x = 46.716
+center_y = 8.614
+center_z = 12.535
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 16
+num_modes = 9
+seed = 42
+out = results\PPARG_2Z_6E_Farnesyl_acetate_out.pdbqt

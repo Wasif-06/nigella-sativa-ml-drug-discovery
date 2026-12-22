@@ -1,0 +1,55 @@
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C10_2  and  O1_18 
+REMARK    2  A    between atoms: C10_2  and  C4_11 
+REMARK    3  A    between atoms: C10_2  and  C15_7 
+REMARK    4  A    between atoms: C11_3  and  C9_16 
+REMARK    5  A    between atoms: C11_3  and  C12_4 
+REMARK    6  A    between atoms: C12_4  and  C15_7 
+REMARK    7  A    between atoms: C13_5  and  C14_6 
+REMARK    8  A    between atoms: C14_6  and  O1_18 
+REMARK    9  A    between atoms: C6_13  and  C8_15 
+REMARK   10  A    between atoms: C8_15  and  C9_16 
+ROOT
+HETATM    1  C10 V77 A 600      44.994   7.867  12.092  1.00 35.75     0.155 C 
+ENDROOT
+BRANCH   1   2
+HETATM    2  O1  V77 A 600      44.114   7.795  10.980  1.00 42.06    -0.371 OA
+BRANCH   2   3
+HETATM    3  C14 V77 A 600      43.850   6.501  10.507  1.00 47.77     0.281 C 
+BRANCH   3   4
+HETATM    4  C13 V77 A 600      43.301   6.713   9.081  1.00 43.65     0.197 C 
+HETATM    5  O3  V77 A 600      42.339   7.569   8.880  1.00 41.97    -0.646 OA
+HETATM    6  O2  V77 A 600      43.819   6.073   8.079  1.00 45.76    -0.646 OA
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   7
+HETATM    7  C4  V77 A 600      44.220   8.333  13.307  1.00 28.05    -0.029 A 
+HETATM    8  C2  V77 A 600      42.937   8.901  13.170  1.00 26.44     0.011 A 
+HETATM    9  C1  V77 A 600      42.251   9.360  14.299  1.00 25.54     0.024 A 
+HETATM   10  C3  V77 A 600      42.869   9.251  15.547  1.00 28.32     0.034 A 
+HETATM   11 CL   V77 A 600      42.052   9.820  16.991  1.00 35.74    -0.084 Cl
+HETATM   12  C5  V77 A 600      44.144   8.695  15.680  1.00 27.92     0.024 A 
+HETATM   13  C7  V77 A 600      44.828   8.236  14.560  1.00 29.32     0.011 A 
+ENDBRANCH   1   7
+BRANCH   1  14
+HETATM   14  C15 V77 A 600      45.916   9.021  11.802  1.00 36.53     0.037 C 
+BRANCH  14  15
+HETATM   15  C12 V77 A 600      47.237   8.627  11.105  1.00 40.66     0.003 C 
+BRANCH  15  16
+HETATM   16  C11 V77 A 600      48.357   9.294  11.922  1.00 40.94     0.000 C 
+BRANCH  16  17
+HETATM   17  C9  V77 A 600      49.540   9.711  11.029  1.00 42.76     0.000 C 
+BRANCH  17  18
+HETATM   18  C8  V77 A 600      50.843   9.180  11.654  1.00 46.38    -0.000 C 
+BRANCH  18  19
+HETATM   19  C6  V77 A 600      51.096   9.872  13.010  1.00 44.49    -0.005 C 
+HETATM   20  C16 V77 A 600      51.937  11.154  12.844  1.00 40.80     0.005 C 
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH   1  14
+TORSDOF 10

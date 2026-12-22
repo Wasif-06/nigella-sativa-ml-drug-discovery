@@ -1,0 +1,12 @@
+receptor = receptors\6MS7_receptor.pdbqt
+ligand = ligands_pdbqt\1_11Z_icosenoyl_2_9Z_12Z_octadecadienoyl.pdbqt
+center_x = 46.716
+center_y = 8.614
+center_z = 12.535
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 16
+num_modes = 9
+seed = 42
+out = results\PPARG_1_11Z_icosenoyl_2_9Z_12Z_octadecadienoyl_out.pdbqt

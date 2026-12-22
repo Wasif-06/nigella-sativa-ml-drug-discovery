@@ -1,0 +1,31 @@
+target,name,group,basis,domain,affinity,site
+DPP4,Apigenin,candidate,top-10 by score,in training,-7.404,
+DPP4,(+-)-Naringenin,candidate,top-10 by score,in training,-7.642,
+DPP4,Nigellidine,candidate,top-10 by score,OUT of domain,-6.929,
+DPP4,Nigellicine,candidate,top-10 by score,OUT of domain,-6.778,
+DPP4,beta-Eudesmol,candidate,top-10 by score,OUT of domain,-6.637,
+DPP4,7-epi-alpha-Eudesmol,candidate,top-10 by score,OUT of domain,-6.29,
+DPP4,Pinocarvone,candidate,top-10 by score,OUT of domain,-5.191,
+DPP4,Pulegone,candidate,top-10 by score,OUT of domain,-5.235,
+DPP4,gamma-Elemene,candidate,top-10 by score,OUT of domain,-5.834,
+DPP4,Cycloartenol,candidate,top-10 by score,OUT of domain,-7.471,
+DPP4,Dithymoquinone,candidate,signature Nigella compound,OUT of domain,-6.924,
+DPP4,alpha-Hederin,candidate,signature Nigella compound,OUT of domain,-8.775,
+DPP4,Thymoquinone,candidate,signature Nigella compound,OUT of domain,-5.339,
+PPARG,Arachidonic acid,candidate,top-10 by score,in training,-6.649,site 600 (orthosteric)
+PPARG,"1-(11Z-icosenoyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphoethanolamine",candidate,top-10 by score,in domain,-7.537,site 600 (orthosteric)
+PPARG,"(E,Z)-farnesol",candidate,top-10 by score,in domain,-6.026,site 600 (orthosteric)
+PPARG,beta-Farnesene,candidate,top-10 by score,in domain,-6.687,site 601 (second V77 site)
+PPARG,"(2Z,6E)-Farnesyl acetate",candidate,top-10 by score,in domain,-7.338,site 601 (second V77 site)
+PPARG,Geranylacetone,candidate,top-10 by score,in domain,-6.67,site 601 (second V77 site)
+PPARG,Citronellyl butyrate,candidate,top-10 by score,OUT of domain,-6.721,site 601 (second V77 site)
+PPARG,"(1,3,3-Trimethylnonyl)benzene",candidate,top-10 by score,OUT of domain,-6.804,site 600 (orthosteric)
+PPARG,Neryl acetate,candidate,top-10 by score,in domain,-6.567,site 601 (second V77 site)
+PPARG,alpha-Curcumene,candidate,top-10 by score,OUT of domain,-7.527,site 601 (second V77 site)
+PPARG,Dithymoquinone,candidate,signature Nigella compound,OUT of domain,-7.969,site 600 (orthosteric)
+PPARG,Nigellidine,candidate,signature Nigella compound,OUT of domain,-8.89,site 600 (orthosteric)
+PPARG,alpha-Hederin,candidate,signature Nigella compound,OUT of domain,-9.089,site 600 (orthosteric)
+PPARG,Thymoquinone,candidate,signature Nigella compound,OUT of domain,-6.029,site 601 (second V77 site)
+DPP4,sitagliptin,control,reference drug,,-8.247,
+DPP4,vildagliptin,control,reference drug + redock of 3W2T ligand,,-7.573,
+PPARG,rosiglitazone,control,reference drug,,-7.795,site 600 (orthosteric)

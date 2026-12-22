@@ -1,0 +1,40 @@
+
+# Python environment
+.venv/
+venv/
+env/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local data
+data/raw/
+data/processed/
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Environment variables and secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Saved machine learning model files
+results/*_xgb_final.json
+
+# Intermediate docking outputs
+data/docking/results/*_out.pdbqt
+data/docking/results/*.log
+data/docking/redock/*_out.pdbqt
+data/docking/redock/*.log
+
+# Intermediate ligand conversion files
+data/docking/ligands_pdb/

@@ -1,0 +1,12 @@
+receptor = receptors\6MS7_receptor.pdbqt
+ligand = redock\V77_crystal.pdbqt
+center_x = 46.716
+center_y = 8.614
+center_z = 12.535
+size_x = 18.75
+size_y = 13.5
+size_z = 17.25
+exhaustiveness = 16
+num_modes = 9
+seed = 42
+out = redock\V77_crystal_kayabox_out.pdbqt

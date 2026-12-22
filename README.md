@@ -100,7 +100,6 @@ nigella-sativa-ml-drug-discovery/
 │   └── archive/
 │
 ├── results/
-│
 ├── .gitignore
 ├── requirements.txt
 └── README.md
